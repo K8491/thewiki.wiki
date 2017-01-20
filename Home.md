@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://static3.wikia.nocookie.net/__cb20130622110142/starcitizen/images/3/3a/300series_brochure_17-1.png&disposition=attachment)
+![](https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png&disposition=attachment)
 
 
 ### Tiedot

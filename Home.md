@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png&disposition=attachment)
+![](https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png)
 
 
 ### Tiedot

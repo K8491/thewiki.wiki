@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://www.clipartlord.com/wp-content/uploads/2016/09/spaceship23.png&disposition=attachment)
+![](http://clipartix.com/wp-content/uploads/2016/09/Alien-spaceship-clipart-cool-images-alien-flying-saucers.gif&disposition=attachment)
 
 
 ### Tiedot

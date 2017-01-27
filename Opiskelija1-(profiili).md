@@ -2,7 +2,7 @@
 
 
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://previews.123rf.com/images/cookelma/cookelma1108/cookelma110800043/10284099-Nerd-Student-Girl-on-a-white-background-Stock-Photo-ugly-nerd-woman.jpg)
 
   * Jenna Morrison
   * on 24 Vuotias opiskelija

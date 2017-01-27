@@ -2,7 +2,7 @@
 
 
 
-![](http://previews.123rf.com/images/cookelma/cookelma1108/cookelma110800043/10284099-Nerd-Student-Girl-on-a-white-background-Stock-Photo-ugly-nerd-woman.jpg)
+![]()
 
   * Jenna Morrison
   * on 24 Vuotias opiskelija

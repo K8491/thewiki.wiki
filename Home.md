@@ -7,13 +7,12 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png)
 
 
 ### Tiedot
 
 * slack k8491
-* Versionumero 0.1
+* Versionumero 0.1b
 * [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
 
 

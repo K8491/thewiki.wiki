@@ -12,21 +12,24 @@ Järjestelmässä tiedosto avataan, päivitetään uudempi versio.
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Työn avaus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Työn linkitys](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Työn avaus]()
+* [Työn linkitys]()
+* [Työn arvionti](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, nähdän ONT verkossa.
 * _Ylläpitäjänä haluan, päivittää ONT:n linkkiä
+* _Vertais arvioija haluaa kirjoittaa 5/5
+* Ohjaaja haluaa tiedon että vertais arvioija sitoutuu antamaansa arviointiin ja ymmärtää velvollisuustensa
 #3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 MOCK
 ![](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
-
+![](https://github.com/K8491/thewiki/blob/master/sitoutuu.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 

@@ -83,17 +83,19 @@ ONT siirtäminen, tarkasteleminen ja arvionti.
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Järjestelmän päivitys/kehitystoiminta pitää pystyä nakittamaan tuleville opiskelijoille
+* Järjestelmän päivitys/kehitystoiminta pitää pystyä nakittamaan tuleville opiskelijoille
 
-Vertaisarvioinnin mahdollistaminen esimerkiksi slack kanavalla, jossa omaa/toisten ONT voi vertailla ja arvioida, siis jos joku oikeasti jaksaa tehdä niin.
+* Vertaisarvioinnin mahdollistaminen esimerkiksi slack kanavalla, jossa omaa/toisten ONT voi vertailla ja arvioida, siis jos joku oikeasti jaksaa tehdä niin.
 
-Palvelu prosessien sähköistäminen ei saa olla rajoite arvioinnin toteutuksessa.
+* Palvelu prosessien sähköistäminen ei saa olla rajoite arvioinnin toteutuksessa.
 
-Hinta pitää olla alle 10000000000b€
+* Hinta pitää olla alle 10000000000b€
 
-Kieli pitää olla Suomeksi ja Englaniksi.
+* Kieli pitää olla Suomeksi ja Englaniksi.
 
-Järjesttelmä ei saa kaatua, niin että tiedot tai työt häviää
+* Järjesttelmä ei saa kaatua, niin että tiedot tai työt häviää
+
+*  Ylläpito 24 /7
 
 
 ### Suorituskyky? (Performance)

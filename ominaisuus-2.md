@@ -14,9 +14,8 @@ Järjestelmässä tiedosto avataan, päivitetään uudempi versio.
 
 * _Käyttäjänä haluan, nähdän ONT verkossa.
 
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+Avautuu välilehdelle
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 

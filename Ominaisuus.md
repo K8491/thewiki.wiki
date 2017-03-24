@@ -25,7 +25,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 MOCK
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock.PNG&disposition=attachment)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset

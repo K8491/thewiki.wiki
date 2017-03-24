@@ -12,8 +12,8 @@ Järjestelmässä tiedosto avataan, päivitetään uudempi versio.
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Työn avaus]()
-* [Työn linkitys]()
+* [Työn avaus](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
+* [Työn linkitys](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
 * [Työn arvionti](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
 
 

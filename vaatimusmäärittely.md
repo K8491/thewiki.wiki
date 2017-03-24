@@ -1,9 +1,8 @@
 # Vaatimusmäärittely
 
-
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](https://github.com/K8491/thewiki/wiki/Asiakas-tarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
@@ -18,293 +17,165 @@
 * [Lähteet]()
 
 ## Johdatus
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+Opinäytetyön arviointi tyokalun vaatimus määrittely.
 
 ### Palvelukuvaus
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Opiskelijat valmistuvat, mutta ennen sitä pitää heidän suorittaa vaadittava opinnäytetyö.
+tämä työ pitää tarkistaa ja arcioida, sitä varten tarvitaan järjestelmä suunnitella.
 
 ### Vaatimusmäärittelytyön tilaaja
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Narsu/Karo/paavo??
 
 ### Vaatimusmäärittelyn toimittaja
-
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+K8491
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+[Asiakas tarina](https://github.com/K8491/thewiki/wiki/Asiakas-tarina)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+![Sidosryhmat](https://github.com/K8491/thewiki/blob/master/3.PNG)
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+![qwrertdtfyg](https://github.com/K8491/thewiki/blob/master/1.PNG)
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 ## Asiakaspolku (Customer Journey)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+![polku](https://github.com/K8491/thewiki/blob/master/2.PNG)
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
+![as](https://github.com/K8491/thewiki/blob/master/4.PNG)
+![asd](https://github.com/K8491/thewiki/blob/master/huono_seikkailu.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-
+Pohjautuen yleisymmärykseen tietotekniikassa ja käytettävyydessä.
+JA JAMK:in ONT prosessin kuvaukseen [JAMK ohjeet](https://intra.jamk.fi/opiskelijat/opinnayte/Sivut/teknologiayksikko_opinnayteohjeet.aspx)
++ [Jamk yleisiä vaatimuksia](http://netisto.fi/jamk-opinnaytetyo/)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| GENREQ001 | Ohjaaja on hyväksynyt raporttisi viimeisen version | Viimeistely | Ohjaaja | 
+| GENREQ002 | Saatuasi luvan ohjaajaltasi olet lähettänyt työsi myös kielen tarkistukseen Hämäläisen Raijalle (suomi) tai Kotikosken Tuulalle (englanti). Olet tehnyt kielen tarkistajan  vaatimat korjaukset. Tiivistelmän englanninkielisen version lähetät Kotikosken Tuulalle (työn ollessa suomenkielinen) | Kielen tarkistus | Hämäläinen Raija| 
+| GENREQ003 | Toimeksiantaja/työelämän ohjaaja on kirjoittanut ja allekirjoittanut arvion (lomake) työstäsi. Olet toimittanut sen ohjaajallesi. Paperikopiot postilaatikkooni Dynamo 5. krs tai riittävän selvät digitaaliset kopiot meilitse kelpaavat. (esim.älypuhelimen kameralla otetut) | Toimeksiannan arvio | Ohjaaja | 
+| GENREQ004 | Olet kirjoittanut ja allekirjoittanut itsearvion (lomake) työstäsi. Olet toimittanut sen ohjaajallesi. Paperikopiot postilaatikkooni Dynamo 5. krs tai riittävän selvät digitaaliset kopiot meilitse kelpaavat. (esim.älypuhelimen kameralla otetut)| Itsearvio | ONT tekijä | 
+| GENREQ005 | Tutustu etukäteen kypsyysnäytteen kirjoittamisohjeisiin | Kypsyys näyte | ONT tekijä | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
+ONT siirtäminen, tarkasteleminen ja arvionti.
+![usecase](https://github.com/K8491/thewiki/blob/master/usecase.PNG)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| REQ001 | ONT linkittäminen järjestelmään | Tekijän oman työn päivittäminen | ONT tekijä | 
+| REQ002 | ONT avaaminen linkistä | Työkalun UI | ONT tekijä 
+| REQ003 | ONT statuksen päivitys | Tekijän oman työn päivittäminen |ohjaaja
+| REQ004 | ONT tulostaminen PDF 10 sekunissa |  |  
+| REQ005 | ONT Vertais arviointi netissä | arvionti | Vertainen opiskelija |
+| REQ006 | Ohjaajan arviointi työstä nähtävissä arvionnit ikunassa | arvionti | ohjaaja |
+| REQ007 | Palvelu prosessien sähköistäminen ei saa olla rajoite arvioinnin toteutuksessa. | Työkalun toimivuus | Suunnittelija |
+| REQ008 | Piilotettu version hallinta ONT, asiakas tiedoista | Järjestelmä | Admin |
+| REQ009 | Piilotettu version hallinta ONT (backup) | Järjestelmä | Admin |
+| REQ010 | ONT voi tarkistaa kevyemmällä plaginointi/virheen tarkistus työkalulla, opiskelijan toimesta ennen todellisia arviointeja. | Järjestelmä | Suunnittelija |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Järjestelmän päivitys/kehitystoiminta pitää pystyä nakittamaan tuleville opiskelijoille
+
+Vertaisarvioinnin mahdollistaminen esimerkiksi slack kanavalla, jossa omaa/toisten ONT voi vertailla ja arvioida, siis jos joku oikeasti jaksaa tehdä niin.
+
+Palvelu prosessien sähköistäminen ei saa olla rajoite arvioinnin toteutuksessa.
+
+Hinta pitää olla alle 10000000000b€
+
+Kieli pitää olla Suomeksi ja Englaniksi.
+
+Järjesttelmä ei saa kaatua, niin että tiedot tai työt häviää
+
 
 ### Suorituskyky? (Performance)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Järjestelmä tukee ainakin 1000 yhtäaikaista käyttäjää. | Suorituskyky | Kehitys ja ylläpito | 
+| REQ00x |Vaste aika ei saa ylittää 10 sek tietokanna toiminoissa| Suorituskyky |  Kehitys ja ylläpito | 
+
 
 ### Luotettavuus?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
+Järjesttelmän tiedot (arvioinnit) pitää kuitata raksittamalla.
 
 ### Tietoturva?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Asiakkaan tietoja ei saa levitellä ilman lupaa julkisesti.| Tietoturva | admin | 
+| REQ00x | 
+Back upit pitää pysyä piilossa. | Tietoturva | admin  | 
+
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+Järjestelmän pitää pystyä toimimaan tietokoneella, tabletilla ja älypuhelimella.
 
 
 ## Palvelu MockUp-prototyyppi
 
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-
+![](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tiedoston avaaminen selaimeen.
+ONT:n linkittäminen järjestelmään.
+ONT Arviointi.
+Prosessin etenemisen tarkkailu.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
+| [Ominaisuus 1](https://github.com/K8491/thewiki/wiki/Ominaisuus) | | |
+| [Ominaisuus 2](https://github.com/K8491/thewiki/wiki/ominaisuus-2) | | |
+| [Ominaisuus 3](https://github.com/K8491/thewiki/wiki/Ominaisuus-3) | | |
 
 
 ## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
+Joskus hamasssa tuleivaisuudessa.
 
 # Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
+JAMK - IT hightect servers
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
+-
 ### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
+Me ensi vuonna? (ei kait...)
 
 # Testauksen vaatimukset (Testing requirements)
-
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
+| [Testitapaus 1](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus)  | Ominaisuus | Suunnittelu ja toteutus|
+| [Testitapaus 2](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-2)  |  Ominaisuus |   Suunnittelu ja toteutus |
+| [Testitapaus 3](https://github.com/K8491/thewiki/wiki/ominaisuus-testitapaus-3)  |  Ominaisuus | Suunnittelu ja toteutus|
+| [Testitapaus 4](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-4)  |  Ominaisuus |   Suunnittelu ja toteutus |
+| [Testitapaus 5](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapahtuma-5)  |   Ominaisuus |  Suunnittelu ja toteutus|
 
 
 # Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
+JAMK on tunnettu oppilaitos ja JAMKilaisissaon paljon opiskelijoita, heistä osa taipuu plaginointiin.
+Paha paha saattaa myös DDOS:illa hyökätä palvelun kimppuun jolloin kurmitus saattaa kaataa järjestelmän.
 
 
 ### Dokumentit, standardit ja lähteet
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-
-*Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+|Id1 | JAMK ELMO  |https://intra.jamk.fi/opiskelijat/opinnayte/Sivut/teknologiayksikko_opinnayteohjeet.aspx| 
+|Id2 | Netisto  | http://netisto.fi/jamk-opinnaytetyo/ | 
 

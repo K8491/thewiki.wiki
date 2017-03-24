@@ -8,9 +8,7 @@
 Opiskelija pystyy lähettämään tiedoston järjestelmään.
 Järjestelmässä tiedosto avataan, päivitetään uudempi versio.
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (ks MOCK UI)
 
 * [Työn avaus](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
 * [Työn linkitys](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)

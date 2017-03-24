@@ -12,3 +12,11 @@
 
 ![423](https://github.com/K8491/thewiki/blob/master/usecase.PNG)
 
+![sitoutuu](https://github.com/K8491/thewiki/blob/master/sitoutuu.PNG)
+
+![Ominaisuus mock](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock.PNG)
+
+![Ominaisuus mock 2](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
+
+
+![viesti yhteys](https://github.com/K8491/thewiki/blob/master/viestiyhteys.PNG)

@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# K8491 Super hieno, tai ei niin hieno arviointi työkalu-palvelun vaatimusmäärittely
 
 
 
@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * slack k8491
-* Versionumero 0.1b
-* [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
+* Versionumero 0.6
+* [Vaatimus määrittely](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely)
 
 

@@ -53,7 +53,7 @@ MOCK
 | [Testitapaus 2](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-2)  |  |  |
 | [Testitapaus 3](https://github.com/K8491/thewiki/wiki/ominaisuus-testitapaus-3)  |  |
 | [Testitapaus 4](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-4)  | |  |
-| [Testitapaus 5]https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapahtuma-5)  |  |  |
+| [Testitapaus 5](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapahtuma-5)  |  |  |
 
 
 

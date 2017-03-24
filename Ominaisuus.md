@@ -47,19 +47,13 @@ MOCK
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
+| Testi NRO  | Linkki  | |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| [Testitapaus 1](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus)  |  |  |
+| [Testitapaus 2](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-2)  |  |  |
+| [Testitapaus 3](https://github.com/K8491/thewiki/wiki/ominaisuus-testitapaus-3)  |  |
+| [Testitapaus 4](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-4)  | |  |
+| [Testitapaus 5]https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapahtuma-5)  |  |  |
 
 
 

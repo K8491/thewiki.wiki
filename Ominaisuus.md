@@ -25,7 +25,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 MOCK
-![](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock.PNG2)
+![](https://github.com/K8491/thewiki/blob/master/ominaisuus_mock2.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset

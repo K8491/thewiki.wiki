@@ -29,7 +29,10 @@ Avautuu välilehdelle
 ### Ominaisuuuteen liittyävät testitapaukset
 
 Linkit kaikkiin testitapuaksiin
-| Testi NRO  | Tila  | |
+| Testi NRO  | Tila 
+
+***
+
 | [Testitapaus 1](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus)  | Suoritettu | 
 | [Testitapaus 2](https://github.com/K8491/thewiki/wiki/Ominaisuus-testitapaus-2)  |  Suoritettu  |  
 | [Testitapaus 3](https://github.com/K8491/thewiki/wiki/ominaisuus-testitapaus-3)  |  Suoritettu  |

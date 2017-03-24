@@ -43,7 +43,6 @@ Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 ## Asiakaspolku (Customer Journey)
 
 ![polku](https://github.com/K8491/thewiki/blob/master/2.PNG)
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 ![as](https://github.com/K8491/thewiki/blob/master/4.PNG)
 ![asd](https://github.com/K8491/thewiki/blob/master/huono_seikkailu.png)
 

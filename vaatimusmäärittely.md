@@ -48,7 +48,11 @@ Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 ## Asiakaspolku (Customer Journey)
 
 ![polku](https://github.com/K8491/thewiki/blob/master/2.PNG)
+
+***
+
 ![as](https://github.com/K8491/thewiki/blob/master/4.PNG)
+***
 ![asd](https://github.com/K8491/thewiki/blob/master/huono_seikkailu.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)

@@ -45,6 +45,13 @@ Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 [7 (vertainen)](https://github.com/K8491/thewiki/wiki/Profiili-7)
 ## Sidosryhmäkuva (Stakeholder map)
 ![qwrertdtfyg](https://github.com/K8491/thewiki/blob/master/1.PNG)
+1. Arvioitava(Opiskelija) on insinnöri joten tekninen puoli ei niinkään ole ongelma työkalunkäytössä, opiskelija suhtautuu työkaluun lähinnä neutraalisti
+2. Tarkastaja joutuu käyttämään työkalua paljon, jolloin pienemmätkin virheet tai viivästykset alkavat ottaa päähän.
+Tarkastaja suhtautuu järjestelmään varauksella ja pienellä agresiolla
+3. Tilaajaa ei kiinnosta järjestelmä, hän haluaa vain itse työn / opinnäytetyöstä saatavan hyödyn itselleen
+4. Vertainen ei tarvitse tiedostoja järjestelmästä, vaan lähinnä lukee opinnäyteyötä/töitä ja antaa arvioinnin
+5. 2 Tarkastaja haluaa että kaikki on OK, (arvioinnit suoritettu ja hyväksytty) ennen kuin hän kuluttaa aikaansa itse työn arviointin, se 2 tarkastajan mielestä tärkeintä järjestelmässä
+6. Paha Paha haluaa rikkoa kaiken, syytä ei tarvitse tietää, se tekee sen koska voi. Jos järjestelmässä on mahdollista tehdä ylimääräistä se todennäköisesti koituu ongelmaksi. (Tiedostojen lataus, käyttäjien yhtäaikainen kirjautuminen yms.)
 ## Asiakaspolku (Customer Journey)
 
 ![polku](https://github.com/K8491/thewiki/blob/master/2.PNG)

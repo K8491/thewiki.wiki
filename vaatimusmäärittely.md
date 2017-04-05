@@ -14,7 +14,7 @@
 * [Julkaisun suunnitelma](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#tunnistetut-riskit-ja-testikohteet)
-* [Lähteet]()
+* [Lähteet](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 Opinäytetyön arviointi tyokalun vaatimus määrittely.
@@ -168,7 +168,7 @@ Me ensi vuonna? (ei kait...)
 
 
 # Tunnistetut riskit ja testikohteet
-JAMK on tunnettu oppilaitos ja JAMKilaisissaon paljon opiskelijoita, heistä osa taipuu plaginointiin.
+JAMK on tunnettu oppilaitos ja JAMKilaisissaon paljon opiskelijoita, heistä osa saattaa taipua plaginointiin.
 Paha paha saattaa myös DDOS:illa hyökätä palvelun kimppuun jolloin kurmitus saattaa kaataa järjestelmän.
 
 

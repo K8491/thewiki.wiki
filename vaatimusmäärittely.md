@@ -13,7 +13,7 @@
 * [Tärkeimmät ominaisuudet](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus]()
+* [Testaus ja laadunvarmistus](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#tunnistetut-riskit-ja-testikohteet)
 * [Lähteet]()
 
 ## Johdatus

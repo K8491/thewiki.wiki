@@ -125,8 +125,7 @@ Järjestelmän pitää pystyä toimimaan tietokoneella, tabletilla ja älypuheli
 
 
 ## Palvelu MockUp-prototyyppi
-
-![](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
+[ Mock](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 Tiedoston avaaminen selaimeen.

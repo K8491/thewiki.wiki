@@ -37,7 +37,13 @@ Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 
 ![Sidosryhmat](https://github.com/K8491/thewiki/blob/master/3.PNG)
 ## Sidosryhmäkuva (Stakeholder map)
-
+[1](https://github.com/K8491/thewiki/wiki/Opiskelija1-(profiili))
+[2](https://github.com/K8491/thewiki/wiki/Opiskelija2-(profiili))
+[3](https://github.com/K8491/thewiki/wiki/Profiili-3)
+[4](https://github.com/K8491/thewiki/wiki/Paha-Profiili-(4))
+[5](https://github.com/K8491/thewiki/wiki/Tilaaja-(profiili-5))
+[6](https://github.com/K8491/thewiki/wiki/Profiili-ohjaaja-(6))
+[7](https://github.com/K8491/thewiki/wiki/Profiili-7)
 ![qwrertdtfyg](https://github.com/K8491/thewiki/blob/master/1.PNG)
 
 ## Asiakaspolku (Customer Journey)

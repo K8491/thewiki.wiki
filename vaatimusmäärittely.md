@@ -33,7 +33,7 @@ K8491
 [Asiakas tarina](https://github.com/K8491/thewiki/wiki/Asiakas-tarina)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
+Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.  (alla lisää)
 
 ![Sidosryhmat](https://github.com/K8491/thewiki/blob/master/3.PNG)
 [1 opiskelija](https://github.com/K8491/thewiki/wiki/Opiskelija1-(profiili))

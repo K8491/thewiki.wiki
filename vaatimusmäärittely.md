@@ -9,6 +9,7 @@
 * [Yleinen käyttötapaus](https://github.com/K8491/thewiki/wiki/Kayttotapaus)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [viestiyhteys](https://github.com/K8491/thewiki/wiki/Viesti-yhteys)
 * [Palvelu MockUp](https://www.fluidui.com/editor/live/preview/p_fmguTlgkdZhTLoOC5aRrfKttzmVT5Z6M.1487321467588)
 * [Tärkeimmät ominaisuudet](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#julkaisun-suunnitelma)

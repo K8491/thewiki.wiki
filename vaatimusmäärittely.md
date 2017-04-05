@@ -36,16 +36,15 @@ K8491
 Opiskelija, tilaaja, ohjaaja1, ohjaaja2, kielikeskus, kela, paha hakkeri.
 
 ![Sidosryhmat](https://github.com/K8491/thewiki/blob/master/3.PNG)
+[1 opiskelija](https://github.com/K8491/thewiki/wiki/Opiskelija1-(profiili))
+[2 opiskelija](https://github.com/K8491/thewiki/wiki/Opiskelija2-(profiili))
+[3 Opiskelija](https://github.com/K8491/thewiki/wiki/Profiili-3)
+[4 (paha)](https://github.com/K8491/thewiki/wiki/Paha-Profiili-(4))
+[5 (tilaaja)](https://github.com/K8491/thewiki/wiki/Tilaaja-(profiili-5))
+[6 (ohjaaja)](https://github.com/K8491/thewiki/wiki/Profiili-ohjaaja-(6))
+[7 (vertainen)](https://github.com/K8491/thewiki/wiki/Profiili-7)
 ## Sidosryhmäkuva (Stakeholder map)
-[1](https://github.com/K8491/thewiki/wiki/Opiskelija1-(profiili))
-[2](https://github.com/K8491/thewiki/wiki/Opiskelija2-(profiili))
-[3](https://github.com/K8491/thewiki/wiki/Profiili-3)
-[4](https://github.com/K8491/thewiki/wiki/Paha-Profiili-(4))
-[5](https://github.com/K8491/thewiki/wiki/Tilaaja-(profiili-5))
-[6](https://github.com/K8491/thewiki/wiki/Profiili-ohjaaja-(6))
-[7](https://github.com/K8491/thewiki/wiki/Profiili-7)
 ![qwrertdtfyg](https://github.com/K8491/thewiki/blob/master/1.PNG)
-
 ## Asiakaspolku (Customer Journey)
 
 ![polku](https://github.com/K8491/thewiki/blob/master/2.PNG)

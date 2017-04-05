@@ -4,7 +4,7 @@ Arvioitava oppilas lisää järjestelmäänsä linkin työhönsä.
 
 ## Kuva
 
-[](https://raw.githubusercontent.com/K8491/thewiki/master/usecase.PNG)
+![](https://raw.githubusercontent.com/K8491/thewiki/master/usecase.PNG)
 
 
 

@@ -4,7 +4,7 @@
 
 * [Asiakastarina](https://github.com/K8491/thewiki/wiki/Asiakas-tarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva]()
+* [Sidosryhmäkuva](https://github.com/K8491/thewiki/wiki/vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
